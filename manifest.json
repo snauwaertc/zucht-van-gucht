@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Zucht, Van Gucht",
+  "version": "1.1.0",
+  "description": "Hides HLN article teasers that mention people you are tired of reading about.",
+  "permissions": ["storage"],
+  "action": {
+    "default_title": "Zucht, Van Gucht",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.hln.be/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

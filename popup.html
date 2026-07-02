@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      font-family: -apple-system, "Segoe UI", sans-serif;
+      font-size: 14px;
+      width: 280px;
+      margin: 0;
+      padding: 12px;
+    }
+    h1 {
+      font-size: 15px;
+      margin: 0 0 8px;
+    }
+    p.hint {
+      color: #666;
+      font-size: 12px;
+      margin: 0 0 8px;
+    }
+    textarea {
+      width: 100%;
+      height: 100px;
+      box-sizing: border-box;
+      font: inherit;
+      resize: vertical;
+    }
+    button {
+      margin-top: 8px;
+      padding: 6px 14px;
+      font: inherit;
+      cursor: pointer;
+    }
+    #status {
+      margin-left: 8px;
+      color: #2a7a2a;
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Zucht, Van Gucht</h1>
+  <p class="hint">One name per line. Teasers mentioning any of these names are hidden on hln.be.</p>
+  <textarea id="names" placeholder="Van Gucht"></textarea>
+  <div>
+    <button id="save">Save</button>
+    <span id="status"></span>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
